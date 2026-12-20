@@ -2584,9 +2584,16 @@
   var SPEED = 90; // بكسل في الثانية: قلّلي الرقم = أبطأ
   var scrolling = false, last = 0, pos = 0;
 
-  function stop() { scrolling = false; }
-  ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(function (e) {
-    window.addEventListener(e, stop, { passive: true });
+  function stop(e) {
+    // لو الحدث جاي من زر الموسيقى، تجاهله وكمّل سكرول
+    if (e && e.target && e.target.closest && e.target.closest('#persistent-audio-pill')) {
+      return;
+    }
+    scrolling = false;
+  }
+
+  ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(function (evt) {
+    window.addEventListener(evt, stop, { passive: true });
   });
 
   function step(t) {
@@ -2611,7 +2618,7 @@
     requestAnimationFrame(step);
   }
 
-  var v = document.querySelector('video');
+  var v = document.getElementById('intro-video-elem');
   if (v) v.addEventListener('ended', function () { setTimeout(start, 600); });
 })();
 </script>

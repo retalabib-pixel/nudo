@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>زفاف محمد &amp; سعاد | دعوة زفاف فاخرة</title>
-  <meta name="description" content="دعوة لحضور حفل زفاف محمد وسعاد. بكل الحب والفرح، ندعوكم لمشاركتنا أجمل ليلة في حياتنا — الخميس 1 يناير 2027 في Grand Hall – Sohag." />
+  <meta name="description" content="دعوة لحضور حفل زفاف محمد وسعاد. بكل الحب والفرح، ندعوكم لمشاركتنا أجمل ليلة في حياتنا — الجمعة 1 يناير 2027 في Grand Hall – Sohag." />
   <meta name="author" content="NUDO Studio" />
   <meta name="theme-color" content="#FAF6EF" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="زفاف محمد &amp; سعاد" />
-  <meta property="og:description" content="بكل الحب والفرح، ندعوكم لمشاركتنا أجمل ليلة في حياتنا — الخميس 1 يناير 2027 في Grand Hall – Sohag." />
+  <meta property="og:description" content="بكل الحب والفرح، ندعوكم لمشاركتنا أجمل ليلة في حياتنا — الجمعة 1 يناير 2027 في Grand Hall – Sohag." />
   <meta property="og:image" content="Mohamed&soad11.jpg" />
 
   <!-- Twitter Card -->
@@ -1487,6 +1487,7 @@
         animation: none !important;
       }
     }
+    .guestbook-status-pill-ar { display: none !important; }
   </style>
 </head>
 <body>
@@ -1603,7 +1604,7 @@
 
       <!-- الموعد والمكان كما طُلب -->
       <div class="royal-date-cartouche">
-        <div class="cartouche-date">الخميس 1 يناير 2027</div>
+        <div class="cartouche-date">الجمعة 1 يناير 2027</div>
         <div class="cartouche-time-venue">الساعة 7:00 مساءً • Grand Hall – Sohag – Egypt</div>
       </div>
     </section>
@@ -1646,7 +1647,7 @@
       </div>
 
       <p class="countdown-timezone-ar">
-        التوقيت المحلي: مصر (Africa/Cairo) • الخميس 1 يناير 2027
+        التوقيت المحلي: مصر (Africa/Cairo) • الجمعة 1 يناير 2027
       </p>
 
       <div class="celebration-banner-ar" id="celebration-banner-ar">
@@ -1797,7 +1798,7 @@
             </svg>
           </div>
           <span class="detail-card-title-ar">الموعد والتوقيت</span>
-          <h3 class="detail-card-main-ar">الخميس 1 يناير 2027</h3>
+          <h3 class="detail-card-main-ar">الجمعة 1 يناير 2027</h3>
           <p class="detail-card-sub-ar">
             الساعة 7:00 مساءً بالتوقيت المحلي<br>
             بمشيئة الله تعالى
@@ -1874,7 +1875,7 @@
         <div style="text-align: center;">
           <div class="guestbook-status-pill-ar preview" id="guestbook-status-badge">
             <span class="status-dot-ar"></span>
-            <span id="guestbook-status-label">سجل التهاني في وضع المعاينة (جاهز للربط مع Firebase)</span>
+            <span id="guestbook-status-label"></span>
           </div>
         </div>
 
@@ -1919,7 +1920,7 @@
     <!-- التذييل مع رابط Instagram لـ استوديو NUDO -->
     <footer class="royal-footer-arabic">
       <div class="footer-names-ar">محمد &amp; سعاد</div>
-      <p class="footer-date-venue-ar">الخميس 1 يناير 2027 • Grand Hall – Sohag</p>
+      <p class="footer-date-venue-ar">الجمعة 1 يناير 2027 • Grand Hall – Sohag</p>
       <div class="footer-nudo-signature">
         مع خالص الحب،
         <a href="https://www.instagram.com/nudo1studio?gwpx=eDY2eW00cjJjaGh5&utm_source=qr" target="_blank" rel="noopener noreferrer" class="nudo-insta-link" title="زيارة حساب استوديو NUDO على Instagram">
@@ -1994,13 +1995,14 @@
        ب. إعدادات Firebase
        ========================================================================== */
     const FIREBASE_CONFIG = {
-      apiKey: "",
-      authDomain: "",
-      databaseURL: "",
-      projectId: "",
-      storageBucket: "",
-      messagingSenderId: "",
-      appId: ""
+      apiKey: "AIzaSyAxwfLtGr1qUtZJLrQb64q2jDIAv6PrQ9k",
+  authDomain: "mohamed-soad.firebaseapp.com",
+  databaseURL: "https://mohamed-soad-default-rtdb.firebaseio.com",
+  projectId: "mohamed-soad",
+  storageBucket: "mohamed-soad.firebasestorage.app",
+  messagingSenderId: "101920647414",
+  appId: "1:101920647414:web:ee497bf81c64a7cb40a4d7",
+  measurementId: "G-PQ1KCX2P7P"
     };
 
     function checkFirebaseActive() {
@@ -2182,7 +2184,7 @@
     });
 
     /* ==========================================================================
-       و. العد التنازلي المباشر (الخميس 1 يناير 2027 الساعة 7:00 مساءً Africa/Cairo)
+       و. العد التنازلي المباشر (الجمعة 1 يناير 2027 الساعة 7:00 مساءً Africa/Cairo)
        ========================================================================== */
     const TARGET_DATE_MILLIS = Date.parse(WEDDING_DETAILS.dateIso);
     const cdDaysVal = document.getElementById("cd-days-val");
@@ -2466,7 +2468,7 @@
 
     function setupLocalPreviewMode() {
       statusBadge.className = "guestbook-status-pill-ar preview";
-      statusLabel.innerText = "سجل التهاني في وضع المعاينة (جاهز للربط مع Firebase)";
+      
 
       wishesStreamList.innerHTML = "";
       const localStored = fetchLocalWishes();
@@ -2577,5 +2579,41 @@
     }
     drawDust();
   </script>
-</body>
+  <script>
+(function () {
+  var SPEED = 90; // بكسل في الثانية: قلّلي الرقم = أبطأ
+  var scrolling = false, last = 0, pos = 0;
+
+  function stop() { scrolling = false; }
+  ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(function (e) {
+    window.addEventListener(e, stop, { passive: true });
+  });
+
+  function step(t) {
+    if (!scrolling) return;
+    if (!last) last = t;
+    pos += (t - last) / 1000 * SPEED;
+    last = t;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    if (pos >= max) {
+      window.scrollTo({ top: max, behavior: 'instant' });
+      scrolling = false;
+      return;
+    }
+    window.scrollTo({ top: pos, behavior: 'instant' });
+    requestAnimationFrame(step);
+  }
+
+  function start() {
+    pos = window.scrollY;
+    last = 0;
+    scrolling = true;
+    requestAnimationFrame(step);
+  }
+
+  var v = document.querySelector('video');
+  if (v) v.addEventListener('ended', function () { setTimeout(start, 600); });
+})();
+</script>
+  </body>
 </html>
